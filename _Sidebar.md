@@ -2,4 +2,6 @@
 
 * Taller Guii Roo
 
-* [Huerto](https://github.com/MarioVB/Casita/wiki/Huerto)
+* [Huerto](Casita/wiki/Huerto)
+
+*[Animales](https://github.com/MarioVB/Casita/wiki/Animales)
