@@ -51,4 +51,9 @@ Entre otras cosas, la chiva también **necesita de un corral**. Mientras tanto n
 Por ahí del 15 de mayo le salió un absceso debajo de la oreja. Con lavados profundos de infusión de caléndula.
 Según la literatura y un amigo veterinario con el lavado se cura, pero debemos estar al pendientes de la aparición de más de ellos. Si esto sucede puede ser evidencia de una enfermedad crónica en la que no tendremos otra opción más que sacrificarla.
 
-Andrea nos hizo el favor de buscar en la red [este](https://drive.google.com/open?id=1f496rsbnRj75-T5S3Ff2vtJYiUmCrqaS) manual de cuidado de cabras. Cuando puedan échenle un ojo para enriquecer y mejorar los cuidados de la chiva.
+Andrea nos hizo el favor de buscar en la red manuales de crianza de cabras:
+1. [Guía para criar cabras sanas](https://drive.google.com/open?id=1j_phlA7Nwd2ivBofrtoUXTpG_47RdyvW)
+2. [Manejo sanitario y reproductivo de cabras](https://drive.google.com/open?id=1f496rsbnRj75-T5S3Ff2vtJYiUmCrqaS) 
+3. [Alimentación y nutrición](https://drive.google.com/open?id=1UKUg4ABNL4GaFzgEqGgq5uFt3-iKcwDe)
+
+Cuando puedan échenle un ojo para enriquecer y mejorar los cuidados de la chiva.
