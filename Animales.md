@@ -2,9 +2,10 @@ Este manual no es una guía exahustiva del cuidado de los animales. Todavía deb
 
 Aquí intentaré exponer el trato que se les ha dado a las gallinas cada día.
 
-**¿Cuánto comen?** **¡¿Qué comen?!**
-
 ## Gallinas
+
+### ¿Cuánto comen?  ¡¿Qué comen?!
+
 Según lo que hemos sabido las gallinas deben de comer:
 
 * Maíz quebrado (100gr = 1 tapa rasa del bote con su comida)
@@ -20,19 +21,7 @@ Al sacarlas de su corral creemos que comen suficientes insectos como para comple
 
 Una de las razones para meterlas a la casita de la precomposta es para que coman verduras y frutas.
 
-## Chiva
-La chiva necesita de mucho tiempo de pastoreo para completar su alimentación.
-
-Además de pastoreo también necesita comer:
-
-* 1 puño de maíz quebrado 
-* Una cucharada grande de sal (se puede disolver en su agua)
-
-Hemos visto que le gustan mucho los frutos de los mezquites.
-
- **¿Qué más necesitan?**
-
-## Gallinas
+### ¿Qué más necesitan?
 
 Además de comer las gallinas también necesitan darse *baños de tierra*, *caminar* y, lo más importante, tener una casita y corral apropiados. 
 
@@ -41,7 +30,25 @@ Hasta el momento las dejamos libres ~1-2 hrs diarias y las metemos a la composta
 Los textos en los que podemos conocer más sobre las necesidades de estos pollos tan locochones son **Manual de producción avícola de las cañadas* (no recuerdo el nombre exacto) y un [comic](https://drive.google.com/open?id=1EJzSJuHD5Y8kJNE3w0O4h4dA-m-0Y7Jf) mucho más ameno que nos proporcionaron en el taller de la ABC. El primero se tiene en físico en la casa y el otro solamente digital.
 
 ## Chiva
+
+### ¿Cuánto come?  ¡¿Qué come?!
+
+La chiva necesita de mucho tiempo de pastoreo para completar su alimentación. Generalmente la ubicamos en distintos puntos de la casa, con su respectiva cubeta de agua, y la cambiamos 2-3 veces al día (siempre se enreda después de un rato). **Cuidar de ubicar la cubeta de tal manera que no la pueda tirar**
+
+Pasearla en el terreno de atrás es una muy buena opción; la chivita te sigue a donde vayas cual perrito.
+
+Además de pastoreo también necesita comer:
+
+* 1 puño de maíz quebrado (antes de dormir)
+* Una cucharada grande de sal (se puede disolver en su agua)
+
+Hemos visto que le gustan mucho los frutos de los mezquites.
+
+### ¿Qué más necesita?
+
 Entre otras cosas, la chiva también **necesita de un corral**. Mientras tanto no estaría mal conseguirle un collar (el de durito no le queda), para evitar lastimarla con la cuerda.
 
 Por ahí del 15 de mayo le salió un absceso debajo de la oreja. Con lavados profundos de infusión de caléndula.
 Según la literatura y un amigo veterinario con el lavado se cura, pero debemos estar al pendientes de la aparición de más de ellos. Si esto sucede puede ser evidencia de una enfermedad crónica en la que no tendremos otra opción más que sacrificarla.
+
+Andrea nos hizo el favor de buscar en la red [este](https://drive.google.com/open?id=1f496rsbnRj75-T5S3Ff2vtJYiUmCrqaS) manual de cuidado de cabras. Cuando puedan échenle un ojo para enriquecer y mejorar los cuidados de la chiva.
