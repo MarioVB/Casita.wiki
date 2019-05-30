@@ -1,6 +1,6 @@
-Este manual no es una guía exahustiva del cuidado de los animales. Todavía debemos aprender muchas cosas distintas.
+Este manual no es una guía exahustiva del cuidado de los animales. Todavía debemos aprender muchas cosas sobre sus hábitos y necesidades.
 
-Aquí intentaré exponer el trato que se le debe de dar a los animales diariamente:
+Aquí intentaré exponer el trato que se les ha dado a las gallinas cada día.
 
 **¿Cuánto comen?** **¡¿Qué comen?!**
 
@@ -22,13 +22,26 @@ Una de las razones para meterlas a la casita de la precomposta es para que coman
 
 ## Chiva
 La chiva necesita de mucho tiempo de pastoreo para completar su alimentación.
-Además de pastoreo también necesita comer 
+
+Además de pastoreo también necesita comer:
 
 * 1 puño de maíz quebrado 
 * Una cucharada grande de sal (se puede disolver en su agua)
 
-Hemos visto que le gustan mucho los frutos de los mezquites
+Hemos visto que le gustan mucho los frutos de los mezquites.
 
  **¿Qué más necesitan?**
 
 ## Gallinas
+
+Además de comer las gallinas también necesitan darse *baños de tierra*, *caminar* y, lo más importante, tener una casita y corral apropiados. 
+
+Hasta el momento las dejamos libres ~1-2 hrs diarias y las metemos a la composta otro rato más. Si bien no están hacinadas, no les vendría mal estar en un lugar más amplio por más tiempo. Una vez sueltas se necesita **estar al pendiente** de ellas pues pueden acabar con algunos **cultivos** en cuestión de minutos. Es por esto que una de las **tareas** más **urgentes** es la **construcción** de su **casa y corral**.
+
+Los textos en los que podemos conocer más sobre las necesidades de estos pollos tan locochones son **Manual de producción avícola de las cañadas* (no recuerdo el nombre exacto) y un [comic](https://drive.google.com/open?id=1EJzSJuHD5Y8kJNE3w0O4h4dA-m-0Y7Jf) mucho más ameno que nos proporcionaron en el taller de la ABC. El primero se tiene en físico en la casa y el otro solamente digital.
+
+## Chiva
+Entre otras cosas, la chiva también **necesita de un corral**. Mientras tanto no estaría mal conseguirle un collar (el de durito no le queda), para evitar lastimarla con la cuerda.
+
+Por ahí del 15 de mayo le salió un absceso debajo de la oreja. Con lavados profundos de infusión de caléndula.
+Según la literatura y un amigo veterinario con el lavado se cura, pero debemos estar al pendientes de la aparición de más de ellos. Si esto sucede puede ser evidencia de una enfermedad crónica en la que no tendremos otra opción más que sacrificarla.
