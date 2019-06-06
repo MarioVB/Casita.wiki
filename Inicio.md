@@ -10,7 +10,7 @@ Los manuales que tenemos hasta ahora los hemos catalogado de esta manera:
 
 >¿Qué comen? ¿Cuánto comen? ¿Qué más necesitan?
 
-* [Casa de Huéspedes](https://github.com/MarioVB/Casita/wiki/Casa-de-Hu%C3%A9spedes)
+* [Casa de Huéspedes](Casa-de-Hu%C3%A9spedes)
 
 >¿Qué hacer antes de recibir a un huésped? ¿Qué hacemos después?
 
@@ -18,6 +18,6 @@ Los manuales que tenemos hasta ahora los hemos catalogado de esta manera:
 
 >¿Qué hacer cuando llueva...?....
 
-* [Huerto]()
+* [Huerto](Huerto)
 
 >Planeación, cantidades, calendarios.....
