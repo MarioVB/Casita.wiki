@@ -1,5 +1,5 @@
 * [Inicio](https://github.com/MarioVB/Casita/wiki/)
-* Casa de Huéspedes
+* [Casa de Huéspedes](Casa-de-Hu%C3%A9spedes)
 
 * Taller Guii Roo
 
