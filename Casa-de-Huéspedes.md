@@ -44,6 +44,14 @@ A parte de la limpieza básica necesitaremos hacer sesiones de limpieza general.
 * Telarañas
 * Manchas profundas en paredes, baños o tarjas
 * Limpieza de vidrios
+
+### Lista de pendientes:
+- [ ] Cambiar chapa de puerta
+- [ ] Conseguir una traba para la puerta
+- [ ] Mezcladora del fregadero
+- [ ] Arreglar taza de baño
+- [ ] Poner candelabro del lado del árbol. (El original está en el taller)
+
 ***
 ### Cocina y cubiertos
 
