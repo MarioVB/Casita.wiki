@@ -9,7 +9,8 @@ Conocidos también como Kefir de agua son organismos probióticos que resultan d
 
 ### Manejo
 
-* Deben estar en un recipiente (preferiblemente vidrio o plástico verde) con agua y endulzante (panela o azúcar)  * Pueden vivir en temperatura ambiente o en el refrigerador 
+* Deben estar en un recipiente (preferiblemente vidrio o plástico verde) con agua y endulzante (panela o azúcar) 
+* Pueden vivir en temperatura ambiente o en el refrigerador 
 * Deben taparse con una tapa que no cierre herméticamente porque necesitan oxigeno
 * Les gustan los lugares secos y oscuros
 
@@ -18,7 +19,7 @@ Conocidos también como Kefir de agua son organismos probióticos que resultan d
 * Según el numero de días que se dejen los tibicos, el agua pasa de tener un sabor dulce (1 - 3 días), a uno mas picante(4 - 7 días), hasta llegar a una bebida alcohólica y avinagrada (8 - 30 días)
 * Recomendamos consumir el agua de tibicos con un mínimo de 12 horas después de haber adicionado el endulzante, y mezclarlo en la proporción de su preferencia con te de kombucha y limón.
 * Debido a que se reproducen facilmente, cada 20 dias se selecciona aproximadamente 200 gramos los cuales se lavan con abundante agua, el resto se lleva a la composta.
-* Con los 200 gramos seleccionados y lavados se inicia nuevamente el proceso en la jarra, con agua y endulzan
+* Con los 200 gramos seleccionados y lavados se inicia nuevamente el proceso en la jarra, con agua y endulzante
 
 ### Alimentación
 
@@ -39,7 +40,7 @@ La kombucha (conocida también como hongo manchuriano, hongo de té u hongo chin
 
 ### Cosecha
 
-* Según el numero de días que se dejen la kombucha, el te pasa de tener un sabor dulce (1 - 2 días), a uno mas acido (4 - 14 días), hasta llegar a vinagre (15 - 30 días)
+* Según el numero de días que se deje la kombucha, el te pasa de tener un sabor dulce (1 - 2 días), a uno mas acido (4 - 14 días), hasta llegar a vinagre (15 - 30 días)
 * Recomendamos consumir el te de kombucha con un mínimo de 24 horas después de haber adicionado el te fresco, y mezclarlo en la proporción de su preferencia con tibios y limón.
 * Para su reproducción se separan manualmente 1 o 2 laminas de kombucha, de tal manera que se pasen a otro frasco con un poco de su liquido base, posteriormente se alimentan e inicia nuevamente el proceso
 * Al momento de cosechar la kombucha nunca y por ningún motivo debe de extraerse la totalidad del liquido del recipiente, esto debido a que la kombucha necesita un mínimo vital del liquido acido para poder sobrevivir. En caso que se rompa el recipiente o se pierda la totalidad de se liquido, se debe adicionar vinagre de manzana.
