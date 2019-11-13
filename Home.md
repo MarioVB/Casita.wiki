@@ -21,3 +21,6 @@ Los manuales que tenemos hasta ahora los hemos catalogado de esta manera:
 * [Huerto](Huerto)
 
 >Planeación, cantidades, calendarios.....
+
+* [Manejo de Combuchas](Manejo-de-Combuchas)
+> 
