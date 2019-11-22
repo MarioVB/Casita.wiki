@@ -27,7 +27,7 @@ Conocidos también como Kefir de agua son organismos probióticos que resultan d
 
 ## Kombucha
 
-La kombucha (conocida también como hongo manchuriano, hongo de té u hongo chino) es una bebida fermentada de ligero sabor ácido, que se prepara mediante té (endulzado que se fermenta mediante una gelatinosa colonia de microorganismos de nombre latino Medusomyces gisevi (consistente principalmente de cepas de Bacterium xylinum, Gluconobácter oxydans y hongos semejantes a levaduras ) de genero Ascomicetos. 
+La kombucha (conocida también como hongo manchuriano, hongo de té u hongo chino) es una bebida fermentada de ligero sabor ácido, que se prepara mediante té (endulzado) que se fermenta mediante una gelatinosa colonia de microorganismos de nombre latino Medusomyces gisevi (consistente principalmente de cepas de Bacterium xylinum, Gluconobácter oxydans y hongos semejantes a levaduras ) de género Ascomicetos. 
 
 Estos hongos y bacterias se convierten azúcar sacarosa en glucosa y fructosa y después en alcohol etílico (potable), gas carbónico (CO2) y ácido acético, todos viven en una simbiosis de mútuo beneficio, formando en la superficie de líquido un cuerpo de aspecto gelatinoso parecido a una medusa.
 
